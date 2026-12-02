@@ -136,7 +136,7 @@ Managed with **Drizzle ORM** on **Neon Serverless PostgreSQL**:
 ### 1. Clone & Install
 
 ```bash
-git clone [https://github.com/misafir-kh/AI-Code-test.git](https://github.com/misafir-kh/AI-Code-test.git)
+git clone https://github.com/misafir-kh/AI-Code-test.git
 cd AI-Code-test
 npm install
 npx playwright install chromium
